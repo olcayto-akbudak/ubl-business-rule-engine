@@ -1,5 +1,7 @@
 # UBL XML İş Kuralı Motoru
 
+[![Verify](https://github.com/olcayto-akbudak/ubl-business-rule-engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/ubl-business-rule-engine/actions/workflows/ci.yml)
+
 **Depo adı:** `ubl-business-rule-engine` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 XML okunabilir olsa bile faturanın miktar, para birimi ve toplamlarının çelişmesini saptamak.
@@ -61,3 +63,10 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [e-Fatura doğrulama kapsamı](https://github.com/olcayto-akbudak/efatura-dogrulama-kapsami)
+- [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery)
+- [API sözleşmesi analizi](https://github.com/olcayto-akbudak/api-contract-evolution)
+- Not: [UBL-TR e-Fatura XML şema hataları](https://olcayto-akbudak.github.io/notlar/ubl-tr-sema-hatalari.html)
